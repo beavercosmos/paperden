@@ -1,0 +1,30 @@
+name: paperden
+description: PDF reader for daily use on the phone.
+publish_to: none
+version: 2.2.1+5
+environment:
+  sdk: ^3.14.4
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.14.0
+  daily_kit:
+    path: ../kit
+  pdfrx: ^3.9.1
+  pdfium_dart: ^0.4.5
+  ffi: ^2.2.0
+  crypto: ^3.0.7
+  path: ^1.9.1
+  archive: ^4.8.3
+  image: ^4.13.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  daily_kit_testing:
+    path: ../kit_testing
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/word/
+    - assets/word/fonts/

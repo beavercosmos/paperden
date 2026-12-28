@@ -1,0 +1,19 @@
+# Publishes the finished, signed app as a release. The file waits on the branch "upload" and is checked before it goes out.
+name: release
+on:
+  workflow_dispatch:
+    inputs:
+      version: { description: "for example 2.2.1", required: true }
+      sha256: { description: "checksum of Paperden.apk", required: true }
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: upload }
+      - run: echo "${{ inputs.sha256 }}  Paperden.apk" | tee Paperden.apk.sha256 | sha256sum --check
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "v${{ inputs.version }}" Paperden.apk Paperden.apk.sha256 --target main --title "Paperden ${{ inputs.version }}" --notes-file notes.md

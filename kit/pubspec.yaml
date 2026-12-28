@@ -1,0 +1,29 @@
+name: daily_kit
+description: Shared type, colours, controls and safe storage for Paperden.
+publish_to: none
+version: 1.0.0
+environment:
+  sdk: ^3.14.4
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.14.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - fonts/OFL.txt
+  fonts:
+    - family: Atkinson
+      fonts:
+        - asset: fonts/AtkinsonHyperlegibleNext-Regular.ttf
+          weight: 400
+        - asset: fonts/AtkinsonHyperlegibleNext-Medium.ttf
+          weight: 500
+        - asset: fonts/AtkinsonHyperlegibleNext-SemiBold.ttf
+          weight: 600
+        - asset: fonts/AtkinsonHyperlegibleNext-Bold.ttf
+          weight: 700

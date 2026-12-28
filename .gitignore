@@ -1,0 +1,18 @@
+build/
+.dart_tool/
+.gradle/
+.kotlin/
+.cxx/
+.idea/
+*.iml
+local.properties
+.flutter-plugins-dependencies
+GeneratedPluginRegistrant.java
+# never public
+*.jks
+*.keystore
+key.properties
+# made by testfiles/make.py and by the tests
+testfiles/*.pdf
+testfiles/src/
+app/shots/

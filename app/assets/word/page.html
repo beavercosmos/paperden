@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline' blob: data:; font-src 'self' data: blob:; img-src data: blob:; connect-src 'self'">
+<title>Word</title>
+<style id="fonts"></style>
+<style id="sheet"></style>
+<style>
+  html, body { margin: 0; padding: 0; background: #fff; }
+  /* What Word uses when a file names no letter size and no font. */
+  #paper { font: 10pt "Times New Roman"; }
+  .paperden-wrapper { padding: 0 !important; background: none !important; display: block !important; }
+  .paperden-wrapper > section.paperden {
+    margin: 0 !important; box-shadow: none !important; box-sizing: border-box !important;
+    overflow: hidden; position: relative; break-after: page; break-inside: avoid;
+  }
+  .paperden-wrapper > section.paperden:last-child { break-after: auto; }
+  p[class*="paperden-num-"]::before { display: inline-block; min-width: var(--hang, 0); text-indent: 0; white-space: pre; }
+  p.continued::before { content: none !important; }
+  section.paperden[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div id="paper"></div>
+<script src="jszip.min.js"></script>
+<script src="docx-preview.min.js"></script>
+<script src="layout.js"></script>
+</body>
+</html>

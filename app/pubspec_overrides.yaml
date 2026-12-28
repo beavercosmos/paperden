@@ -1,0 +1,3 @@
+dependency_overrides:
+  pdfium_dart:
+    path: ../third_party/pdfium_dart
